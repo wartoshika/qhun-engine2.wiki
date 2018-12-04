@@ -9,6 +9,9 @@
 - [ ] Collision detection with tiled
 - [ ] Interactive tiles (using mouse or interaction key)
 - [x] Simple sprite animations
+- [ ] Websocket for message bus
+- [ ] Shared folder for DI and Reflection
+- [ ] Http utils for auth state and storage connections
 
 ### Nice to have
 - [ ] Changeable mouse cursor
